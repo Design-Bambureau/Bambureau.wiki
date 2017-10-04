@@ -1,3 +1,3 @@
 por [Raul Mizuru](https://www.facebook.com/mizuru.raul)   
-![](https://raw.githubusercontent.com/GuilhermeLaurente/projeto2/master/render2.jpg)
-![](https://raw.githubusercontent.com/GuilhermeLaurente/projeto2/master/render1.jpg)
+![](https://raw.githubusercontent.com/Design-Bambureau/Bambureau/master/render2.jpg)
+![](https://raw.githubusercontent.com/Design-Bambureau/Bambureau/master/render1.jpg)
