@@ -1,6 +1,6 @@
 Joana é a persona escolhida para o projeto.
 
-![](https://raw.githubusercontent.com/GuilhermeLaurente/projeto2/master/Folio.png)
+![](https://raw.githubusercontent.com/Design-Bambureau/Bambureau/master/Folio.png)
 
 ## Interação   
 #### Que características de interface (ergonomia, usabilidade e outras), o artefato deve apresentar?
